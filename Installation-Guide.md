@@ -1,5 +1,6 @@
-### WMTN Installation Guide
 This wiki will guide you through building both the front-end and back-end for the React based website.
+
+All guides assume you already all [Prerequisites](https://github.com/McCoughskii/wmtn-site-frontend/wiki/Installation-Guide/_edit#prerequisites)
 ***
 
 **This Wiki will guide you through the following**
