@@ -2,7 +2,7 @@
 This wiki will guide you through building both the front-end and back-end for the React based website.
 ***
 
-# This Wiki will guide you through the following
+**This Wiki will guide you through the following**
 * configuring and building the back-end
 * hosting the back-end
 * configuring and building the front-end
