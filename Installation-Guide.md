@@ -4,7 +4,7 @@ All guides assume you already all [Prerequisites](https://github.com/McCoughskii
 ***
 
 **This Wiki will guide you through the following**
-* configuring and building the back-end
+* [Configuring the Back-End](https://github.com/McCoughskii/wmtn-site-frontend/wiki/Back-end-Configuration)
 * hosting the back-end
 * configuring and building the front-end
 * hosting the front-end
